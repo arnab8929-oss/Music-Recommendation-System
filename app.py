@@ -1,4 +1,3 @@
-
 import streamlit as st
 import pandas as pd
 import numpy as np
@@ -34,7 +33,7 @@ try:
     if uploaded_file is not None:
         df = load_data(uploaded_file)
     else:
-        df = load_data("music_dataset.xlsx")
+        df = load_data("music_dataset_500.xlsx")
 
 except Exception as e:
     st.error(f"Unable to load dataset: {e}")
